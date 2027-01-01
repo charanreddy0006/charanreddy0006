@@ -24,6 +24,23 @@ I don't want to stop at knowing how something works. I want to understand why it
 
 ---
 
+### 2026 in Review & 2027 Focus
+
+**Featured project**
+- [ev-charging-demand](https://github.com/charanreddy0006/ev-charging-demand) — Short-term energy load and occupancy forecasting for public EV charging stations (currently Day 9 / 15: data validation, hourly aggregation, EDA, leak-free lag/calendar features, baselines, LightGBM, quantile forecasting, and station residual diagnostics).
+
+**Selected 2026 open-source highlights**
+- **Merged PRs:** `exmergo/dex` (#798, #865, #1185), `pola-rs/geopolars` (#365), `ML4SCI/DeepLense-AI-Scientist` (#595), `esploro-group/regllm` (#14), `srpadmanabhuni/agentest` (#657, #702), `aditya8242/omniscreen-agent` (#19, #22), `VirusHacks/parkinson-disease` (#475), and `loophalt/loophalt` (#797).
+- **Reviewed & merged:** `sqlfluff/sqlfluff` (#9681) and `broiisapro/tickcheck` (#52).
+- **Active PRs & recent reviews heading into 2027:** `graphistry/pygraphistry` (#3145), `ibis-project/ibis` (#12352), `narwhals-dev/narwhals` (#4392), `brightwind-dev/brightwind` (#702), `paname-lib/paname` (#854), `icenet-ai/icenet` (#370), and `apache/airflow` (#78259).
+
+**2027 goals**
+- Ship `ev-charging-demand` `v1.0.0` (inference pipeline, FastAPI endpoint, monitoring, tests, Docker, and CI).
+- Keep contributing regularly to data engineering, SQL, and Python ML repositories.
+- Build practical projects at the intersection of data, ML systems, and automotive/energy applications.
+
+---
+
 <div align="center">
 
 ## THE GITHUB JOURNEY
